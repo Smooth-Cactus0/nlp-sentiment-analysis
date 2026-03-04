@@ -1,0 +1,22 @@
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+models/bert/
+models/distilbert/
+models/roberta/
+**/models/bert/
+**/models/distilbert/
+**/models/roberta/
+
+# Data (large)
+data/raw/
+data/processed/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
